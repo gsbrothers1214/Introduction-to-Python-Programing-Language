@@ -1,0 +1,8 @@
+print("Hello World!")
+print("My name is Girish")
+print("My Favourite Game is BasketBall")
+print("The Result of 5+3 is =",5+3)
+print("The Result of 6-3 is =",6-3)
+print("The Result of 5*10 is =",5*10)
+print("The Result of 100/10 is =",100/10)
+print("The Result of 10//10 is =",10//10)
